@@ -1,1 +1,1 @@
-# Sql-Exercise
+# Sql-Exercises
